@@ -1,7 +1,5 @@
 # <p align="center"> Hi there, I'm Mu-Chun Wan (万木春)👋 </p>
 
-Interest lies in the field of **plant single-cell analysis** to unravel the complexities of plant biology at the cellular level and beyond.
-
 ## 👨‍🔬 About Me | 关于我
 
 * 🎓 **Current Status:** PhD Candidate in Bioinformatics
@@ -18,8 +16,3 @@ Interest lies in the field of **plant single-cell analysis** to unravel the comp
 * **GitHub:** You are here!
 * **ORCID:** `https://orcid.org/0009-0000-1122-8893`
 * **ResearchGate:** `https://www.researchgate.net/profile/Muchun-Wan` 
-
-## 🛠️ Skills & Expertise | 专业技能
-* **Omics Data Expertise:**
-    * Single-cell RNA-seq (scRNA-seq)、Single-cell ATAC-seq (scATAC)
-    * Bulk RNA-seq、ChIP-seq、BS-seq(WGBS)、ATAC-seq ...
