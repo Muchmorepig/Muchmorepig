@@ -1,10 +1,8 @@
 # <p align="center"> Hi there, I'm Mu-Chun Wan (万木春)👋 </p>
 
 ## 👨‍🔬 About Me | 关于我
-
-* 🎓 **Current Status:** PhD Candidate in Bioinformatics
 * 🌱 **Research Focus:** Plant single-cell omics, and more.
-* 🏫 **Affiliations:** (Ph.D. student, jointly affiliated)
+* 🏫 **Affiliations:** 
     * ShanghaiTech University (上海科技大学)
     * CAS Center for Excellence in Molecular Plant Sciences (CEMPS, 中科院分子植物科学卓越创新中心)
 
