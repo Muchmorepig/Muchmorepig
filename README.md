@@ -1,13 +1,5 @@
 # <p align="center"> Hi there, I'm Mu-Chun Wan (万木春)👋 </p>
 
-## 👨‍🔬 About Me | 关于我
-* 🌱 **Research Focus:** Plant single-cell omics, and more.
-* 🏫 **Affiliations:** 
-    * ShanghaiTech University (上海科技大学)
-    * CAS Center for Excellence in Molecular Plant Sciences (CEMPS, 中科院分子植物科学卓越创新中心)
-
-* 💬 **Ask me about:** Plant genomics, transcriptomics, single-cell data analysis, or anything related to bioinformatics in plant science!
-
 ## 📫 How to Reach Me | 联系方式
 
 * **Email:** `wanmchun@foxmail.com`
